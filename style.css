@@ -437,3 +437,19 @@ footer {
 footer p {
   text-align: center;
 }
+
+/* Let the existing project cards wrap without squeezing titles or buttons. */
+#projects { height: auto; }
+#projects .experience-details-container > .about-containers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+#projects .project-role { font-weight: 600; }
+#projects .project-summary { margin: 0.75rem 0; text-align: left; }
+#projects .project-summary + .btn-container { margin-top: 1rem; }
+#projects a.project-btn { text-decoration: none; }
+@media screen and (max-width: 760px) {
+  #projects .experience-details-container > .about-containers {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
